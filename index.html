@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="manifest" href="manifest.json">
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js');
+  }
+</script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muskan App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muskan App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">...</header>
+    <main class="feed"></main>
+    <nav class="bottom-nav">...</nav>
+
+    <script src="comments.js"></script>
+    <script src="likes.js"></script>
+    <script src="main.js"></script>
+
+</body>
+</html>
+
+<body>
+
+    <header class="navbar">
+        <h1 class="logo">Muskan</h1>
+        <div class="nav-icons">
+            <span>❤️</span> <span>💬</span>
+        </div>
+    </header>
+
+    <main class="feed">
+        <div class="post">
+            <div class="post-header"><b>muskan_creates</b></div>
+            <div class="post-image" style="height: 300px; background: #ddd;"></div>
+            <div class="post-actions">❤️ 💬 🚀</div>
+            <p><strong>muskan_creates</strong> My first clone app! 💖</p>
+        </div>
+    </main>
+
+    <!-- index.html ka bottom-nav -->
+<nav class="bottom-nav">
+    <a href="index.html">🏠</a>
+    <span>🔍</span> 
+    <span>➕</span> 
+    <span>🔔</span> 
+    <a href="profile.html">👤</a> <!-- Ye link aapko profile page pe le jayega -->
+</nav>
+
+
+</body>
+</html>
