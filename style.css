@@ -1,0 +1,9 @@
+bdb; margin-bottom: 30px; }
+/* Line 6 */ .post-header { padding: 10px; font-weight: bold; }
+/* Line 7 */ .post-image { height: 350px; background: #eee; width: 100%; }
+/* Line 8 */ .post-actions { padding: 10px; font-size: 24px; }
+/* Line 9 */ .post-caption { padding: 0 10px 10px 10px; }
+.comment-box { display: flex; padding: 10px; border-top: 1px solid #dbdbdb; }
+.comment-box input { flex: 1; border: 1px solid #ccc; padding: 5px; }
+.comment-box button { margin-left: 5px; cursor: pointer; }
+.comment-list { padding-left: 20px; font-size: 14px; }
